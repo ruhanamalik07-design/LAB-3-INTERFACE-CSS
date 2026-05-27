@@ -99,3 +99,32 @@ body{
     max-width: 550px;
     margin-bottom: 30px;
 }
+/* Buttons */
+.hero-buttons{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 45px;
+}
+
+.primary-btn{
+    text-decoration: none;
+    background-color: #111;
+    color: white;
+    padding: 14px 26px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover{
+    background-color: #333;
+}
+
+.secondary-btn{
+    text-decoration: none;
+    border: 1px solid #ccc;
+    padding: 14px 26px;
+    border-radius: 30px;
+    color: #111;
+    font-size: 14px;
+}
