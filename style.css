@@ -142,3 +142,45 @@ body{
     font-size: 14px;
     color: #777;
 }
+/* Hero Image */
+.hero-image{
+    flex: 1;
+    position: relative;
+}
+
+/* Image Placeholder */
+.image-placeholder{
+    background-color: #dcdcdc;
+    height: 500px;
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #666;
+    font-size: 18px;
+}
+
+/* Floating Cards */
+.floating-card{
+    position: absolute;
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.top-card{
+    top: 30px;
+    left: -30px;
+}
+
+.bottom-card{
+    bottom: 30px;
+    right: -30px;
+}
