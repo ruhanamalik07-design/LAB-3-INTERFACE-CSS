@@ -8,7 +8,7 @@
 /* Body */
 body{
     font-family: 'Poppins', sans-serif;
-    background-color: #f7f7f7;
+    background: linear-gradient(to bottom right, #f8f9fc, #eef1f7);
     color: #111;
     line-height: 1.6;
 }
@@ -19,7 +19,7 @@ body{
     align-items: center;
 
     padding: 25px 8%;
-    background-color: white;
+    background: linear-gradient(to bottom right, #ffffff, #f0f0f0);
 }
 
 .logo{
@@ -38,10 +38,28 @@ body{
     color: #333;
     font-size: 15px;
     transition: 0.3s;
+     position: relative;
+    padding: 5px 0;
+}
+.nav-links a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background-color: #111;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover::after{
+    width: 100%;
 }
 
 .nav-links a:hover{
     color: #000;
+
+    text-shadow: 0 0 8px rgba(0,0,0,0.15);
 }
 
 .nav-buttons{
@@ -143,25 +161,64 @@ body{
     color: #777;
 }
 /* Hero Image */
+.hero-img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 25px;
+    transition: 0.4s ease;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
 .hero-image{
-    flex: 1;
     position: relative;
+    display: inline-block;
+}
+
+/* hover effect (like your placeholder had) */
+.hero-img:hover{
+    transform: scale(1.03) rotate(-1deg);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+}
+.blur-circle{
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    background-color: rgba(0,0,0,0.06);
+
+    border-radius: 50%;
+
+    top: -40px;
+    right: -40px;
+
+    filter: blur(40px);
+
+    z-index: -1;
 }
 
 /* Image Placeholder */
 .image-placeholder{
-    background-color: #dcdcdc;
+    background: linear-gradient(135deg, #dfe6ee, #cfd8e3);
+
     height: 500px;
+
     border-radius: 25px;
 
     display: flex;
     justify-content: center;
     align-items: center;
 
-    color: #666;
+    color: #555;
     font-size: 18px;
-}
 
+    transition: 0.4s ease;
+}
+.image-placeholder:hover{
+    transform: scale(1.03) rotate(-1deg);
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
 /* Floating Cards */
 .floating-card{
     position: absolute;
@@ -173,6 +230,8 @@ body{
 
     font-size: 14px;
     font-weight: 500;
+
+    animation: float 3s ease-in-out infinite;
 }
 
 .top-card{
@@ -183,6 +242,20 @@ body{
 .bottom-card{
     bottom: 30px;
     right: -30px;
+}
+.primary-btn:hover{
+    background-color: #333;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.secondary-btn:hover{
+    background-color: #111;
+    color: white;
+
+    transition: 0.3s;
 }
 /* Services */
 .services{
@@ -212,7 +285,9 @@ body{
 }
 
 .service-card:hover{
-    transform: translateY(-5px);
+    transform: translateY(-10px) scale(1.02);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
 }
 
 .service-card h3{
@@ -257,6 +332,23 @@ body{
 .light-btn{
     background-color: white;
     color: #111;
+}
+.hero,
+.services,
+.cta-section{
+    animation: fadeUp 1s ease;
+}
+@keyframes fadeUp{
+
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 /* Footer */
 footer{
