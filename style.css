@@ -128,3 +128,17 @@ body{
     color: #111;
     font-size: 14px;
 }
+/* Stats */
+.stats{
+    display: flex;
+    gap: 40px;
+}
+
+.stat-box h3{
+    font-size: 28px;
+}
+
+.stat-box p{
+    font-size: 14px;
+    color: #777;
+}
